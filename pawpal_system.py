@@ -45,6 +45,17 @@ class Pet:
     name: str
     species: str
     tasks: list = field(default_factory=list)
+    age_years: float = None
+    notes: str = ""
+
+    def life_stage(self):
+        """Return 'young', 'adult', 'senior', or 'unknown' based on species and age."""
+        if self.age_years is None:
+            return "unknown"
+        if self.age_years < 1:
+            return "young"
+        senior_age = 10 if self.species == "cat" else 7
+        return "senior" if self.age_years >= senior_age else "adult"
 
     def add_task(self, task):
         """Add a task to this pet."""
