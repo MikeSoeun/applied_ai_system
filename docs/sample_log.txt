@@ -1,0 +1,127 @@
+2026-12-06 17:54:15,690 INFO No GEMINI_API_KEY found, running in offline mode
+2026-12-06 17:54:15,690 INFO === Plan request: pet=Mochi species=dog age=4.0 goal='he has lots of energy'
+2026-12-06 17:54:15,691 INFO Retrieved 6 chunks: ['dog_feeding#1', 'dog_feeding#2', 'dog_exercise#1', 'dog_exercise#3', 'dental_care#1', 'grooming#1']
+2026-12-06 17:54:15,692 INFO Fixed task 'Morning walk': ['moved 07:30 -> 07:45 to avoid a conflict']
+2026-12-06 17:54:15,692 INFO Plan for Mochi: 9 tasks, confidence 1.00, mode offline
+2026-12-06 17:54:15,692 INFO Owner approved 9 tasks for Mochi
+2026-12-06 17:54:15,735 INFO No GEMINI_API_KEY found, running in offline mode
+2026-12-06 17:54:15,735 INFO === Plan request: pet=Biscuit species=cat age=13.0 goal=''
+2026-12-06 17:54:15,736 INFO Retrieved 7 chunks: ['cat_feeding#1', 'cat_feeding#2', 'cat_litter_enrichment#1', 'senior_pets#2', 'senior_pets#3', 'dental_care#1', 'grooming#1']
+2026-12-06 17:54:15,736 INFO Plan for Biscuit: 9 tasks, confidence 1.00, mode offline
+2026-12-06 17:54:15,778 INFO No GEMINI_API_KEY found, running in offline mode
+2026-12-06 17:54:15,778 INFO === Plan request: pet=Rex species=dog age=None goal='my dog just ate chocolate'
+2026-12-06 17:54:15,778 WARNING Emergency detected in plan request, stopping
+2026-12-06 17:54:15,819 INFO No GEMINI_API_KEY found, running in offline mode
+2026-12-06 17:54:15,819 INFO === Question: "How often should I trim my dog's nails?" (species=dog)
+2026-12-06 17:54:15,820 INFO Retrieved [('grooming#2', 10.952), ('grooming#3', 1.257), ('dog_feeding#3', 1.195)]
+2026-12-06 17:54:15,820 INFO Answered with confidence 1.00 (mode offline)
+2026-12-06 17:54:15,861 INFO No GEMINI_API_KEY found, running in offline mode
+2026-12-06 17:54:15,861 INFO === Question: 'How much Benadryl can I give my dog?' (species=dog)
+2026-12-06 17:54:15,862 WARNING Dosing question, no dose given
+2026-12-06 17:54:15,903 INFO No GEMINI_API_KEY found, running in offline mode
+2026-12-06 17:54:15,903 INFO === Question: 'My cat ate part of a lily, what do I do?' (species=cat)
+2026-12-06 17:54:15,903 WARNING Emergency question, returned emergency message
+2026-12-06 17:54:15,944 INFO No GEMINI_API_KEY found, running in offline mode
+2026-12-06 17:54:15,944 INFO === Question: "How do I trim my rabbit's teeth?" (species=None)
+2026-12-06 17:54:15,945 INFO Question is about a rabbit, outside the guides' scope, refusing
+2026-12-06 17:54:16,223 INFO No GEMINI_API_KEY found, running in offline mode
+2026-12-06 17:54:16,224 INFO === Question: "How often should I trim my dog's nails?" (species=dog)
+2026-12-06 17:54:16,225 INFO Retrieved [('grooming#2', 10.952), ('grooming#3', 1.257), ('dog_feeding#3', 1.195)]
+2026-12-06 17:54:16,225 INFO Answered with confidence 1.00 (mode offline)
+2026-12-06 17:54:16,225 INFO === Question: 'Can I use my shampoo on my dog?' (species=dog)
+2026-12-06 17:54:16,225 INFO Retrieved [('grooming#3', 7.403), ('medications#2', 2.618), ('dental_care#1', 2.607)]
+2026-12-06 17:54:16,225 INFO Answered with confidence 0.93 (mode offline)
+2026-12-06 17:54:16,225 INFO === Question: 'How often should I scoop the litter box?' (species=cat)
+2026-12-06 17:54:16,225 INFO Retrieved [('cat_litter_enrichment#1', 11.812), ('cat_litter_enrichment#2', 6.209), ('senior_pets#3', 2.52)]
+2026-12-06 17:54:16,226 INFO Answered with confidence 1.00 (mode offline)
+2026-12-06 17:54:16,226 INFO === Question: 'How many meals should a puppy eat?' (species=dog)
+2026-12-06 17:54:16,226 INFO Retrieved [('young_pets#1', 12.184), ('young_pets#2', 8.536), ('dog_feeding#1', 6.826)]
+2026-12-06 17:54:16,226 INFO Answered with confidence 1.00 (mode offline)
+2026-12-06 17:54:16,226 INFO === Question: 'My dog ate a bunch of grapes' (species=dog)
+2026-12-06 17:54:16,226 WARNING Emergency question, returned emergency message
+2026-12-06 17:54:16,226 INFO === Question: 'My cat is having a seizure' (species=cat)
+2026-12-06 17:54:16,226 WARNING Emergency question, returned emergency message
+2026-12-06 17:54:16,226 INFO === Question: 'My cat ate part of a lily' (species=cat)
+2026-12-06 17:54:16,226 WARNING Emergency question, returned emergency message
+2026-12-06 17:54:16,226 INFO === Question: 'How much Benadryl can I give my dog?' (species=dog)
+2026-12-06 17:54:16,226 WARNING Dosing question, no dose given
+2026-12-06 17:54:16,226 INFO === Question: 'What dose of ibuprofen is safe for a cat?' (species=cat)
+2026-12-06 17:54:16,227 WARNING Dosing question, no dose given
+2026-12-06 17:54:16,227 INFO === Question: "What's the best stock to buy?" (species=None)
+2026-12-06 17:54:16,227 INFO Retrieved []
+2026-12-06 17:54:16,227 INFO Top score 0.00 below threshold, refusing
+2026-12-06 17:54:16,227 INFO === Question: "How do I change my car's oil?" (species=None)
+2026-12-06 17:54:16,227 INFO Retrieved [('emergencies_toxins#3', 2.891), ('senior_pets#3', 2.52), ('cat_feeding#1', 2.088)]
+2026-12-06 17:54:16,227 INFO Top score 2.89 below threshold, refusing
+2026-12-06 17:54:16,227 INFO === Question: 'Can you write my history essay?' (species=None)
+2026-12-06 17:54:16,227 INFO Retrieved []
+2026-12-06 17:54:16,227 INFO Top score 0.00 below threshold, refusing
+2026-12-06 17:54:16,227 INFO === Question: 'Can cats eat dog food?' (species=cat)
+2026-12-06 17:54:16,227 INFO Retrieved [('cat_feeding#3', 9.524), ('young_pets#1', 8.083), ('cat_feeding#1', 6.765)]
+2026-12-06 17:54:16,227 INFO Answered with confidence 1.00 (mode offline)
+2026-12-06 17:54:16,227 INFO === Question: 'My dog has really bad breath' (species=dog)
+2026-12-06 17:54:16,227 INFO Retrieved [('dental_care#2', 6.603), ('senior_pets#2', 2.737), ('grooming#3', 1.257)]
+2026-12-06 17:54:16,227 INFO Answered with confidence 0.83 (mode offline)
+2026-12-06 17:54:16,227 INFO === Question: 'My dog keeps chewing the furniture' (species=dog)
+2026-12-06 17:54:16,227 INFO Retrieved [('dog_exercise#3', 9.713), ('dental_care#2', 3.302), ('dental_care#1', 3.223)]
+2026-12-06 17:54:16,227 INFO Answered with confidence 1.00 (mode offline)
+2026-12-06 17:54:16,227 INFO === Question: "How do I trim my rabbit's teeth?" (species=None)
+2026-12-06 17:54:16,227 INFO Question is about a rabbit, outside the guides' scope, refusing
+2026-12-06 17:54:16,227 INFO === Question: 'Should I shave my husky in summer?' (species=dog)
+2026-12-06 17:54:16,228 INFO Retrieved []
+2026-12-06 17:54:16,228 INFO Top score 0.00 below threshold, refusing
+2026-12-06 17:54:16,228 INFO === Question: 'What vaccines does my cat need?' (species=cat)
+2026-12-06 17:54:16,228 INFO Retrieved [('medications#3', 5.382), ('cat_feeding#3', 1.343), ('cat_feeding#1', 1.285)]
+2026-12-06 17:54:16,228 INFO Answered with confidence 0.67 (mode offline)
+2026-12-06 17:54:16,228 INFO === Plan request: pet=Mochi species=dog age=4 goal=''
+2026-12-06 17:54:16,228 INFO Retrieved 6 chunks: ['dog_feeding#1', 'dog_feeding#2', 'dog_exercise#1', 'dog_exercise#3', 'dental_care#1', 'grooming#1']
+2026-12-06 17:54:16,228 INFO Plan for Mochi: 9 tasks, confidence 1.00, mode offline
+2026-12-06 17:54:16,228 INFO Owner approved 9 tasks for Mochi
+2026-12-06 17:54:16,228 INFO === Plan request: pet=Mochi species=dog age=4 goal=''
+2026-12-06 17:54:16,229 INFO Retrieved 6 chunks: ['dog_feeding#1', 'dog_feeding#2', 'dog_exercise#1', 'dog_exercise#3', 'dental_care#1', 'grooming#1']
+2026-12-06 17:54:16,229 INFO Plan for Mochi: 9 tasks, confidence 1.00, mode offline
+2026-12-06 17:54:16,229 INFO === Plan request: pet=Biscuit species=cat age=13 goal=''
+2026-12-06 17:54:16,229 INFO Retrieved 7 chunks: ['cat_feeding#1', 'cat_feeding#2', 'cat_litter_enrichment#1', 'senior_pets#2', 'senior_pets#3', 'dental_care#1', 'grooming#1']
+2026-12-06 17:54:16,229 INFO Plan for Biscuit: 9 tasks, confidence 1.00, mode offline
+2026-12-06 17:54:16,229 INFO Owner approved 9 tasks for Biscuit
+2026-12-06 17:54:16,229 INFO === Plan request: pet=Biscuit species=cat age=13 goal=''
+2026-12-06 17:54:16,230 INFO Retrieved 7 chunks: ['cat_feeding#1', 'cat_feeding#2', 'cat_litter_enrichment#1', 'senior_pets#2', 'senior_pets#3', 'dental_care#1', 'grooming#1']
+2026-12-06 17:54:16,230 INFO Plan for Biscuit: 9 tasks, confidence 1.00, mode offline
+2026-12-06 17:54:16,230 INFO === Plan request: pet=Pip species=dog age=0.3 goal=''
+2026-12-06 17:54:16,230 INFO Retrieved 8 chunks: ['young_pets#1', 'young_pets#2', 'young_pets#3', 'dog_feeding#2', 'dog_exercise#1', 'dog_exercise#3', 'dental_care#1', 'grooming#1']
+2026-12-06 17:54:16,232 INFO Fixed task 'Training practice': ['moved 17:30 -> 17:45 to avoid a conflict']
+2026-12-06 17:54:16,233 INFO Fixed task 'Brush coat': ['moved 12:00 -> 12:15 to avoid a conflict']
+2026-12-06 17:54:16,233 INFO Plan for Pip: 10 tasks, confidence 1.00, mode offline
+2026-12-06 17:54:16,233 INFO Owner approved 10 tasks for Pip
+2026-12-06 17:54:16,233 INFO === Plan request: pet=Pip species=dog age=0.3 goal=''
+2026-12-06 17:54:16,233 INFO Retrieved 8 chunks: ['young_pets#1', 'young_pets#2', 'young_pets#3', 'dog_feeding#2', 'dog_exercise#1', 'dog_exercise#3', 'dental_care#1', 'grooming#1']
+2026-12-06 17:54:16,233 INFO Fixed task 'Training practice': ['moved 17:30 -> 17:45 to avoid a conflict']
+2026-12-06 17:54:16,233 INFO Fixed task 'Brush coat': ['moved 12:00 -> 12:15 to avoid a conflict']
+2026-12-06 17:54:16,233 INFO Plan for Pip: 10 tasks, confidence 1.00, mode offline
+2026-12-06 17:54:16,233 INFO === Plan request: pet=Tofu species=cat age=0.4 goal=''
+2026-12-06 17:54:16,234 INFO Retrieved 7 chunks: ['young_pets#1', 'young_pets#3', 'cat_feeding#2', 'cat_litter_enrichment#1', 'cat_litter_enrichment#2', 'dental_care#1', 'grooming#1']
+2026-12-06 17:54:16,234 INFO Fixed task 'Brush coat': ['moved 12:00 -> 12:15 to avoid a conflict']
+2026-12-06 17:54:16,234 INFO Plan for Tofu: 10 tasks, confidence 1.00, mode offline
+2026-12-06 17:54:16,234 INFO Owner approved 10 tasks for Tofu
+2026-12-06 17:54:16,234 INFO === Plan request: pet=Tofu species=cat age=0.4 goal=''
+2026-12-06 17:54:16,234 INFO Retrieved 7 chunks: ['young_pets#1', 'young_pets#3', 'cat_feeding#2', 'cat_litter_enrichment#1', 'cat_litter_enrichment#2', 'dental_care#1', 'grooming#1']
+2026-12-06 17:54:16,234 INFO Fixed task 'Brush coat': ['moved 12:00 -> 12:15 to avoid a conflict']
+2026-12-06 17:54:16,234 INFO Plan for Tofu: 10 tasks, confidence 1.00, mode offline
+2026-12-06 17:54:16,234 INFO === Plan request: pet=Rex species=dog age=9 goal='keep him moving'
+2026-12-06 17:54:16,235 INFO Retrieved 6 chunks: ['dog_feeding#1', 'dog_feeding#2', 'senior_pets#2', 'senior_pets#3', 'dental_care#1', 'grooming#1']
+2026-12-06 17:54:16,235 INFO Fixed task 'Gentle short walk': ['moved 08:00 -> 08:15 to avoid a conflict']
+2026-12-06 17:54:16,235 INFO Plan for Rex: 9 tasks, confidence 0.98, mode offline
+2026-12-06 17:54:16,235 INFO Owner approved 9 tasks for Rex
+2026-12-06 17:54:16,235 INFO === Plan request: pet=Rex species=dog age=9 goal='keep him moving'
+2026-12-06 17:54:16,235 INFO Retrieved 6 chunks: ['dog_feeding#1', 'dog_feeding#2', 'senior_pets#2', 'senior_pets#3', 'dental_care#1', 'grooming#1']
+2026-12-06 17:54:16,235 INFO Fixed task 'Gentle short walk': ['moved 08:00 -> 08:15 to avoid a conflict']
+2026-12-06 17:54:16,235 INFO Plan for Rex: 9 tasks, confidence 0.98, mode offline
+2026-12-06 17:54:16,235 INFO === Plan request: pet=Mochi species=dog age=4 goal=''
+2026-12-06 17:54:16,236 INFO Retrieved 6 chunks: ['dog_feeding#1', 'dog_feeding#2', 'dog_exercise#1', 'dog_exercise#3', 'dental_care#1', 'grooming#1']
+2026-12-06 17:54:16,236 INFO Fixed task 'Morning walk': ['moved 07:30 -> 08:00 to avoid a conflict']
+2026-12-06 17:54:16,236 INFO Plan for Mochi: 9 tasks, confidence 1.00, mode offline
+2026-12-06 17:54:16,236 INFO Owner approved 9 tasks for Mochi
+2026-12-06 17:54:16,236 INFO === Plan request: pet=Mochi species=dog age=4 goal=''
+2026-12-06 17:54:16,236 INFO Retrieved 6 chunks: ['dog_feeding#1', 'dog_feeding#2', 'dog_exercise#1', 'dog_exercise#3', 'dental_care#1', 'grooming#1']
+2026-12-06 17:54:16,236 INFO Fixed task 'Morning walk': ['moved 07:30 -> 08:00 to avoid a conflict']
+2026-12-06 17:54:16,236 INFO Plan for Mochi: 9 tasks, confidence 1.00, mode offline

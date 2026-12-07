@@ -1,0 +1,48 @@
+flowchart TD
+    User([Pet owner]) -->|pet info + goal, or a question| UI[Streamlit app.py or ai_demo.py CLI]
+    UI --> GUARD{Guardrails<br/>emergency? dosing? other animal?}
+    GUARD -->|emergency| EMG[Emergency message + guide excerpt]
+    GUARD -->|dosing| DOSE[No-dose message + medication safety excerpt]
+    GUARD -->|other animal| OOS[Refuse: guides cover dogs and cats only]
+    GUARD -->|plan request| P1
+    GUARD -->|care question| Q1
+
+    subgraph RAG[Retrieval - rag.py]
+        KB[(knowledge_base: 10 care guides, 28 sections)] --> RET[BM25 retriever with synonyms and species filter]
+    end
+
+    subgraph Agent[CarePlanAgent - agent.py]
+        P1[1 Plan: choose care topics from species, life stage, notes, goal] --> P2[2 Retrieve best guide section per topic]
+        P2 --> P3[3 Draft tasks that cite a source: Gemini JSON, or offline guide TASK lines]
+        P3 --> P4[4 Check: valid fields, cited source was retrieved, no doses, no duplicates]
+        P4 --> P5[5 Fix: shift conflicting times, coerce bad fields, retry Gemini once, else fall back offline]
+        P5 --> P6[6 Verify with Scheduler.detect_conflicts on a copy]
+        P6 --> P7[7 Confidence score]
+    end
+
+    subgraph QA[CareAssistant - agent.py]
+        Q1[Retrieve top sections] --> Q2{Score above threshold?}
+        Q2 -->|no| REF[Refuse: ask your vet]
+        Q2 -->|yes| Q3[Answer with S# citations: Gemini, or offline extractive]
+        Q3 --> Q4[Check: has citation, no dose amounts, retry once]
+    end
+
+    P2 <--> RET
+    Q1 <--> RET
+    LLM[[Gemini API - llm.py, optional]] -.-> P3
+    LLM -.-> Q3
+
+    P7 --> HUMAN{{Human in the loop: owner reviews and unticks tasks}}
+    HUMAN -->|approved tasks| SCHED[pawpal_system.py: Owner, Pet, Task, Scheduler]
+    SCHED --> OUT[Today's schedule + conflict warnings]
+    Q4 --> ANS[Answer + sources + confidence]
+
+    subgraph Testing[Reliability checks]
+        T1[pytest: 44 tests, fake LLM for model paths]
+        T2[eval/run_eval.py: 36 checks to eval/results.md]
+        LOG[(logs/pawpal_ai.log: every step, fix, and refusal)]
+    end
+    Agent -.-> LOG
+    QA -.-> LOG
+    T1 -.tests.-> Agent
+    T2 -.evaluates.-> QA
